@@ -1,0 +1,110 @@
+/* Import modern premium system fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+    color: #F4F4F5;
+}
+
+/* Background overrides */
+.stApp {
+    background: radial-gradient(circle at top center, #0F111A 0%, #09090B 100%) !important;
+}
+
+/* Header & Typography Styling */
+h1, h2, h3 {
+    font-weight: 700 !important;
+    letter-spacing: -0.025em !important;
+    color: #FFFFFF !important;
+}
+
+/* Premium Glowing Buttons */
+div.stButton > button {
+    background: linear-gradient(135deg, #6366F1 0%, #4F46E5 100%) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 0.6rem 1.4rem !important;
+    font-weight: 600 !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3) !important;
+}
+
+div.stButton > button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.5) !important;
+    background: linear-gradient(135deg, #4F46E5 0%, #3730A3 100%) !important;
+}
+
+/* Metric / Health Dashboard KPI Cards */
+.metric-card {
+    background: rgba(24, 24, 27, 0.7) !important;
+    border: 1px solid rgba(39, 39, 42, 0.8) !important;
+    border-radius: 12px !important;
+    padding: 1.5rem !important;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4) !important;
+    backdrop-filter: blur(10px) !important;
+    transition: border 0.3s ease !important;
+}
+
+.metric-card:hover {
+    border-color: rgba(99, 102, 241, 0.5) !important;
+}
+
+.metric-label {
+    font-size: 0.85rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    color: #A1A1AA !important;
+    font-weight: 500 !important;
+}
+
+.metric-value {
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+    color: #FFFFFF !important;
+    margin-top: 0.5rem !important;
+}
+
+.metric-delta {
+    font-size: 0.85rem !important;
+    font-weight: 600 !important;
+    margin-top: 0.25rem !important;
+}
+
+.delta-up { color: #10B981 !important; }
+.delta-down { color: #EF4444 !important; }
+
+/* Custom Feature Cards for Landing Page */
+.feature-card {
+    background: linear-gradient(180deg, rgba(24, 24, 27, 0.8) 0%, rgba(18, 18, 18, 0.8) 100%) !important;
+    border: 1px solid rgba(39, 39, 42, 1) !important;
+    border-radius: 12px !important;
+    padding: 2rem !important;
+    margin-bottom: 1.5rem !important;
+    transition: transform 0.3s ease, border-color 0.3s ease !important;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px) !important;
+    border-color: rgba(99, 102, 241, 0.4) !important;
+}
+
+/* Custom styled Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #0B0B0C !important;
+    border-right: 1px solid #1E1E21 !important;
+}
+
+/* File Uploader styling */
+[data-testid="stFileUploader"] {
+    background-color: rgba(24, 24, 27, 0.5) !important;
+    border: 2px dashed rgba(99, 102, 241, 0.4) !important;
+    border-radius: 12px !important;
+    padding: 2rem !important;
+    transition: border 0.3s ease !important;
+}
+
+[data-testid="stFileUploader"]:hover {
+    border-color: rgba(99, 102, 241, 0.8) !important;
+}
