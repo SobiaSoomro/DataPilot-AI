@@ -19,6 +19,7 @@ class AppConfig:
             "file_name": "",
             "health_score": 100,
             "health_details": {},
+            "prediction_results": None,
             "gemini_api_key": os.getenv("GEMINI_API_KEY", ""),
             "chat_history": [],
             "forecast_results": None,
